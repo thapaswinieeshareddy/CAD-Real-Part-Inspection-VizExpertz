@@ -1,0 +1,16 @@
+Image,Fastener,Mean_Absolute_Difference,Changed_Pixel_Fraction
+BG_00_TestImage.png,Top-left,0.0,0.0
+BG_00_TestImage.png,Top-right,22.125,0.4004
+BG_00_TestImage.png,Centre,0.0,0.0
+BG_00_TestImage.png,Bottom-left,0.0,0.0
+BG_00_TestImage.png,Bottom-right,0.0,0.0
+BG_00_TestImage2.png,Top-left,0.0,0.0
+BG_00_TestImage2.png,Top-right,25.173,0.4273
+BG_00_TestImage2.png,Centre,0.0,0.0
+BG_00_TestImage2.png,Bottom-left,0.0,0.0
+BG_00_TestImage2.png,Bottom-right,0.0,0.0
+BG_00_TestImage3.png,Top-left,8.282,0.1605
+BG_00_TestImage3.png,Top-right,0.0,0.0
+BG_00_TestImage3.png,Centre,0.0,0.0
+BG_00_TestImage3.png,Bottom-left,0.0,0.0
+BG_00_TestImage3.png,Bottom-right,0.0,0.0

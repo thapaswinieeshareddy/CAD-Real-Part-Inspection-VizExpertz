@@ -1,0 +1,16 @@
+Image,Component_ID,Component,Correlation,Mean_Absolute_Difference
+BG_00_TestImage.png,22,Top-left fastener,1.0,0.0
+BG_00_TestImage.png,23,Top-right fastener,1.0,0.0
+BG_00_TestImage.png,24,Centre fastener,0.1019,32.8
+BG_00_TestImage.png,25,Bottom-left fastener,1.0,0.0
+BG_00_TestImage.png,26,Bottom-right fastener,1.0,0.0
+BG_00_TestImage2.png,22,Top-left fastener,1.0,0.0
+BG_00_TestImage2.png,23,Top-right fastener,1.0,0.0
+BG_00_TestImage2.png,24,Centre fastener,0.284,29.52
+BG_00_TestImage2.png,25,Bottom-left fastener,1.0,0.0
+BG_00_TestImage2.png,26,Bottom-right fastener,1.0,0.0
+BG_00_TestImage3.png,22,Top-left fastener,1.0,0.0
+BG_00_TestImage3.png,23,Top-right fastener,1.0,0.0
+BG_00_TestImage3.png,24,Centre fastener,1.0,0.0
+BG_00_TestImage3.png,25,Bottom-left fastener,0.0338,24.09
+BG_00_TestImage3.png,26,Bottom-right fastener,1.0,0.0

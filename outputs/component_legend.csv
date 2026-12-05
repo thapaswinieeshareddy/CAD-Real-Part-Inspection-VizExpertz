@@ -1,0 +1,33 @@
+Label ID,Component,Pixel Area,Mask Status
+1,side_cover,4315,HAS MASK PIXELS
+2,box,2660105,HAS MASK PIXELS
+3,slanted_plate,358,HAS MASK PIXELS
+4,small_washer_2,694,HAS MASK PIXELS
+5,small_washer_1,526,HAS MASK PIXELS
+6,large_washer_5,14408,HAS MASK PIXELS
+7,large_washer_4,25544,HAS MASK PIXELS
+8,large_washer_3,12662,HAS MASK PIXELS
+9,large_washer_2,17092,HAS MASK PIXELS
+10,large_washer_1,23180,HAS MASK PIXELS
+11,M10_nuts_5,291,HAS MASK PIXELS
+12,M10_nuts_4,208,HAS MASK PIXELS
+13,M10_nuts_3,197,HAS MASK PIXELS
+14,M10_nuts_2,72,HAS MASK PIXELS
+15,M10_nuts_1,102,HAS MASK PIXELS
+16,M8_nuts_3,6852,HAS MASK PIXELS
+17,M8_nuts_6,262,HAS MASK PIXELS
+18,M8_nuts_5,113,HAS MASK PIXELS
+19,M8_nuts_4,84,HAS MASK PIXELS
+20,M8_nuts_1,392,HAS MASK PIXELS
+21,M8_nuts_2,109,HAS MASK PIXELS
+22,hex nut style 1 gradeab_iso-7_BRep_1.019,20047,HAS MASK PIXELS
+23,hex nut style 1 gradeab_iso-7_BRep_1.020,24673,HAS MASK PIXELS
+24,hex nut style 1 gradeab_iso-7_BRep_1.021,30470,HAS MASK PIXELS
+25,hex nut style 1 gradeab_iso-7_BRep_1.017,31491,HAS MASK PIXELS
+26,hex nut style 1 gradeab_iso-7_BRep_1.018,20067,HAS MASK PIXELS
+27,hex nut style 1 gradeab_iso-7_BRep_1.003,3123,HAS MASK PIXELS
+28,hex nut style 1 gradeab_iso-7_BRep_1.004,18,HAS MASK PIXELS
+29,hex nut style 1 gradeab_iso-7_BRep_1.001,0,NO MASK PIXELS
+30,hex nut style 1 gradeab_iso-7_BRep_1.002,0,NO MASK PIXELS
+31,hex nut style 1 gradeab_iso-7_BRep_1.027,0,NO MASK PIXELS
+32,hex nut style 1 gradeab_iso-7_BRep_1.028,5511,HAS MASK PIXELS
