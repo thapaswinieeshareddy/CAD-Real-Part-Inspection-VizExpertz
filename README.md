@@ -1,59 +1,82 @@
 # CAD Real-Part Inspection System
 
-A computer vision-based inspection application that compares CAD reference images with real-world images to identify potentially missing or mismatched components.
+A computer-vision-based application for inspecting physical components against CAD/reference images using image registration, component masks, and image-difference analysis.
 
-The project uses Python, OpenCV, and Streamlit to perform image comparison, visualize differences, review component status, and generate inspection reports.
+The project provides an interactive Streamlit dashboard to visualize component information, compare reference and physical images, review inspection results, and generate downloadable reports.
 
-## Project Overview
+## 1. Problem Statement
 
-In manufacturing and assembly environments, verifying that all required components are correctly present is important for quality control.
+The objective is to develop a system that identifies and inspects components in physical assembly images using the corresponding CAD/reference images, segmentation masks, and JSON component metadata.
 
-This project explores a computer vision-based approach to real-part inspection by comparing reference images with actual test images.
+The system aims to:
 
-The application highlights regions with visual differences and provides an interface for reviewing and confirming component status.
+- Identify components listed in the provided JSON file.
+- Compare physical assembly images with CAD/reference images.
+- Analyze component-level visual differences.
+- Highlight regions that may require inspection.
+- Present component-wise inspection results.
+- Support future position and dimensional verification.
 
-## Key Features
+## 2. Features Implemented
 
-- **Reference Image Comparison:** Compare real-world test images against a reference image.
-- **Image Processing:** Use OpenCV and NumPy for image processing and comparison.
-- **Region-Based Inspection:** Analyze predefined component regions for visual differences.
-- **Component Status Review:** Review and manually confirm component status as PRESENT, ABSENT, or REVIEW.
-- **Visual Results:** Generate annotated images to highlight inspection regions.
-- **Inspection Reports:** Export inspection results as CSV files.
-- **Interactive Interface:** Use a Streamlit web application to upload images and review results.
+### Image Processing and Registration
+- Loads CAD/reference images and physical test images.
+- Uses feature-based image registration to align images.
+- Uses ORB feature detection and matching with homography-based alignment.
+- Displays registration matches and alignment information.
 
-## Technologies Used
+### Component Mapping and Analysis
+- Reads component names and stencil values from JSON metadata.
+- Uses segmentation masks to identify component regions.
+- Performs component-level image-difference analysis.
+- Generates visual overlays and component inspection images.
+- Identifies regions with significant visual differences for further review.
+
+### Inspection Dashboard
+- Interactive Streamlit interface.
+- Reference and physical image visualization.
+- Component-wise inspection information.
+- Inspection status classification:
+  - PRESENT
+  - ABSENT
+  - REVIEW REQUIRED
+- Summary of inspection results.
+- Annotated inspection visualizations.
+
+### Report Generation
+- CSV inspection reports.
+- Annotated PNG images.
+- Component analysis reports.
+- Downloadable inspection results.
+
+## 3. Technology Stack
 
 | Technology | Purpose |
 |---|---|
-| Python | Core programming language |
-| OpenCV | Image processing and comparison |
-| NumPy | Numerical and image array operations |
-| Pandas | Inspection report handling |
-| Streamlit | Interactive web interface |
-| Matplotlib | Visualization |
-| Pillow | Image handling |
+| Python | Core development |
+| Streamlit | Interactive web dashboard |
+| OpenCV | Image processing and registration |
+| NumPy | Numerical operations and image arrays |
+| Pandas | Component analysis and CSV reports |
+| JSON | Component metadata and mapping |
+| Matplotlib | Image visualization |
 
-## Project Structure
+## 4. Project Structure
 
 ```text
-CAD-Real-Part-Inspection/
+CAD-Real-Part-Inspection-VizExpertz/
 │
 ├── app.py
-├── requirements.txt
-├── README.md
-├── .gitignore
 │
 ├── data/
 │   └── sample/
 │       ├── 0000.json
 │       ├── BG_00.png
 │       ├── FG_00.png
-│       ├── Mask_00_00.bmp
 │       ├── BG_00_TestImage.png
 │       ├── BG_00_TestImage2.png
 │       ├── BG_00_TestImage3.png
-│       └── TestCase2/
+│       └── Mask_00_00.bmp
 │
 ├── docs/
 │   └── architecture.md
@@ -61,105 +84,135 @@ CAD-Real-Part-Inspection/
 ├── outputs/
 │   ├── components/
 │   ├── inspection/
-│   └── region_checks/
+│   ├── registration/
+│   ├── component_analysis/
+│   ├── assembly_inspection/
+│   ├── mask_overlays/
+│   └── suspicious_components/
 │
-└── src/
-    ├── analyze_masks.py
-    ├── compare_fastener_regions.py
-    ├── compare_test_images.py
-    ├── extract_components.py
-    ├── front_component_review.py
-    ├── inspect_dataset.py
-    ├── manual_align.py
-    ├── register_images.py
-    └── visualize_labels.py
+├── src/
+│   ├── inspection_engine.py
+│   ├── image_registration.py
+│   ├── component_difference_analysis.py
+│   ├── fastener_assembly_inspector.py
+│   ├── assembly_classifier.py
+│   ├── analyze_masks.py
+│   ├── extract_components.py
+│   ├── inspect_dataset.py
+│   └── other analysis and visualization scripts
+│
+├── requirements.txt
+├── .gitignore
+└── README.md
 ```
 
-## Installation and Setup
+## 5. Installation and Setup
 
-### 1. Clone the repository
+### Prerequisites
+
+- Python 3.11 or later
+- Git
+- pip
+
+### Step 1: Clone the repository
 
 ```bash
 git clone https://github.com/thapaswinieeshareddy/CAD-Real-Part-Inspection-VizExpertz.git
+```
+
+### Step 2: Navigate into the project
+
+```bash
 cd CAD-Real-Part-Inspection-VizExpertz
 ```
 
-### 2. Create a virtual environment
+### Step 3: Create a virtual environment
+
+Windows:
 
 ```bash
-python -m venv venv
+python -m venv .venv
 ```
 
-### 3. Activate the environment
-
-For Windows:
+Activate it:
 
 ```bash
-venv\Scripts\activate
+.venv\Scripts\activate
 ```
 
-### 4. Install dependencies
+### Step 4: Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Run the Application
+## 6. Running the Application
 
-Start the Streamlit application:
+Start the Streamlit application using:
 
 ```bash
-streamlit run app.py
+python -m streamlit run app.py
 ```
 
-Open the local URL displayed in the terminal to access the application.
+The application will open in your browser, usually at:
 
-Upload a test image, review the comparison results, confirm component statuses, and export the inspection report.
+```text
+http://localhost:8501
+```
 
-## Inspection Workflow
+## 7. Inspection Workflow
 
-1. Load the reference image.
-2. Upload a real-world test image.
-3. Compare the corresponding image regions.
-4. Identify regions with significant visual differences.
-5. Review the detected differences.
-6. Manually confirm the component status.
-7. Generate annotated inspection results and export the CSV report.
+The application follows this general workflow:
 
-## Results and Outputs
+1. Load the reference/CAD-related image and physical test image.
+2. Read component metadata from the JSON file.
+3. Load segmentation masks and map stencil values to components.
+4. Detect image features and perform image registration.
+5. Compare aligned reference and physical image regions.
+6. Calculate component-level image differences.
+7. Generate inspection status suggestions.
+8. Display component analysis and annotated visualizations.
+9. Export inspection reports in CSV and PNG formats.
 
-The project includes generated inspection outputs such as:
+## 8. Proposed Architecture – Position and Dimensional Verification
 
-- Component extraction images
-- Component boundary visualizations
-- Image registration comparisons
-- Annotated inspection images
-- Region-based difference visualizations
-- CSV component and inspection reports
+The project also includes an architecture document describing a possible extension for more comprehensive physical-part verification.
 
-These outputs are available in the `outputs/` directory.
+The proposed approach includes:
 
-## Limitations
+- CAD model and design specification extraction.
+- Camera calibration and image preprocessing.
+- Geometric alignment between CAD and physical images.
+- Component localization and segmentation.
+- Position and orientation comparison.
+- Dimensional measurement and tolerance evaluation.
+- Inspection reporting and visualization.
 
-The current implementation uses image-based comparison and predefined inspection regions.
+Refer to `docs/architecture.md` for the detailed architecture.
 
-Results may be affected by lighting variations, image alignment, camera angle, and other visual changes.
+## 9. Limitations and Future Improvements
 
-A high difference score indicates a region that requires review; it does not independently prove that a component is missing. Manual verification is supported through the application.
+The current implementation uses image registration, segmentation masks, image-difference analysis, and rule-based inspection suggestions.
 
-## Future Enhancements
+Some component results require human verification. Image differences can also be affected by lighting, shadows, orientation, and alignment errors.
 
-- More robust image alignment and registration
-- Automatic component detection using deep learning
-- Geometric verification of component positions
-- Dimension measurement and tolerance checking
-- Improved inspection under different lighting conditions
-- Automated component classification
+Future improvements include:
 
-## Author
+- More robust automatic component detection.
+- Improved missing-component classification.
+- Better handling of overlapping and partially visible components.
+- Camera calibration and accurate dimensional measurement.
+- Automated position and orientation tolerance checks.
+- More comprehensive validation across different assemblies.
 
-**Thapaswini Eesha**
+The proposed dimensional-verification architecture is a future extension and should not be confused with fully implemented dimensional measurement.
 
-B.Tech – Computer Science and Engineering
+## 10. Expected Outcome
 
-Vellore Institute of Technology
+The application provides an interactive environment for comparing physical assembly images with CAD/reference information, analyzing component-level differences, reviewing potentially missing or misplaced components, and generating inspection reports.
+
+It establishes a foundation for extending the workflow into a more comprehensive automated CAD-based quality inspection system.
+
+---
+
+**Repository:** https://github.com/thapaswinieeshareddy/CAD-Real-Part-Inspection-VizExpertz
