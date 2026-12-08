@@ -1,0 +1,435 @@
+[
+  {
+    "name": "side_cover",
+    "stencil_value": 1,
+    "total_regions": 925,
+    "regions_over_50_pixels": 4,
+    "largest_region": 181,
+    "regions": [
+      {
+        "area": 181,
+        "bbox": [
+          2060,
+          454,
+          1,
+          181
+        ]
+      },
+      {
+        "area": 58,
+        "bbox": [
+          1992,
+          455,
+          1,
+          58
+        ]
+      },
+      {
+        "area": 58,
+        "bbox": [
+          1994,
+          686,
+          1,
+          58
+        ]
+      },
+      {
+        "area": 57,
+        "bbox": [
+          1993,
+          571,
+          1,
+          57
+        ]
+      }
+    ]
+  },
+  {
+    "name": "box",
+    "stencil_value": 2,
+    "total_regions": 1,
+    "regions_over_50_pixels": 1,
+    "largest_region": 2672169,
+    "regions": [
+      {
+        "area": 2672169,
+        "bbox": [
+          1254,
+          193,
+          1821,
+          1928
+        ]
+      }
+    ]
+  },
+  {
+    "name": "slanted_plate",
+    "stencil_value": 3,
+    "total_regions": 262,
+    "regions_over_50_pixels": 0,
+    "largest_region": 12,
+    "regions": []
+  },
+  {
+    "name": "small_washer_2",
+    "stencil_value": 4,
+    "total_regions": 404,
+    "regions_over_50_pixels": 0,
+    "largest_region": 23,
+    "regions": []
+  },
+  {
+    "name": "small_washer_1",
+    "stencil_value": 5,
+    "total_regions": 291,
+    "regions_over_50_pixels": 0,
+    "largest_region": 28,
+    "regions": []
+  },
+  {
+    "name": "large_washer_5",
+    "stencil_value": 6,
+    "total_regions": 334,
+    "regions_over_50_pixels": 1,
+    "largest_region": 13905,
+    "regions": [
+      {
+        "area": 13905,
+        "bbox": [
+          1517,
+          1897,
+          234,
+          159
+        ]
+      }
+    ]
+  },
+  {
+    "name": "large_washer_4",
+    "stencil_value": 7,
+    "total_regions": 166,
+    "regions_over_50_pixels": 1,
+    "largest_region": 25289,
+    "regions": [
+      {
+        "area": 25289,
+        "bbox": [
+          1405,
+          919,
+          284,
+          257
+        ]
+      }
+    ]
+  },
+  {
+    "name": "large_washer_3",
+    "stencil_value": 8,
+    "total_regions": 153,
+    "regions_over_50_pixels": 1,
+    "largest_region": 12537,
+    "regions": [
+      {
+        "area": 12537,
+        "bbox": [
+          2553,
+          1851,
+          229,
+          174
+        ]
+      }
+    ]
+  },
+  {
+    "name": "large_washer_2",
+    "stencil_value": 9,
+    "total_regions": 71,
+    "regions_over_50_pixels": 1,
+    "largest_region": 17071,
+    "regions": [
+      {
+        "area": 17071,
+        "bbox": [
+          2040,
+          1433,
+          251,
+          209
+        ]
+      }
+    ]
+  },
+  {
+    "name": "large_washer_1",
+    "stencil_value": 10,
+    "total_regions": 1,
+    "regions_over_50_pixels": 1,
+    "largest_region": 23418,
+    "regions": [
+      {
+        "area": 23418,
+        "bbox": [
+          2658,
+          879,
+          277,
+          255
+        ]
+      }
+    ]
+  },
+  {
+    "name": "M10_nuts_5",
+    "stencil_value": 11,
+    "total_regions": 199,
+    "regions_over_50_pixels": 0,
+    "largest_region": 17,
+    "regions": []
+  },
+  {
+    "name": "M10_nuts_4",
+    "stencil_value": 12,
+    "total_regions": 157,
+    "regions_over_50_pixels": 0,
+    "largest_region": 10,
+    "regions": []
+  },
+  {
+    "name": "M10_nuts_3",
+    "stencil_value": 13,
+    "total_regions": 130,
+    "regions_over_50_pixels": 0,
+    "largest_region": 27,
+    "regions": []
+  },
+  {
+    "name": "M10_nuts_2",
+    "stencil_value": 14,
+    "total_regions": 52,
+    "regions_over_50_pixels": 0,
+    "largest_region": 4,
+    "regions": []
+  },
+  {
+    "name": "M10_nuts_1",
+    "stencil_value": 15,
+    "total_regions": 66,
+    "regions_over_50_pixels": 0,
+    "largest_region": 4,
+    "regions": []
+  },
+  {
+    "name": "M8_nuts_3",
+    "stencil_value": 16,
+    "total_regions": 225,
+    "regions_over_50_pixels": 1,
+    "largest_region": 6480,
+    "regions": [
+      {
+        "area": 6480,
+        "bbox": [
+          2576,
+          634,
+          72,
+          111
+        ]
+      }
+    ]
+  },
+  {
+    "name": "M8_nuts_6",
+    "stencil_value": 17,
+    "total_regions": 156,
+    "regions_over_50_pixels": 0,
+    "largest_region": 7,
+    "regions": []
+  },
+  {
+    "name": "M8_nuts_5",
+    "stencil_value": 18,
+    "total_regions": 93,
+    "regions_over_50_pixels": 0,
+    "largest_region": 5,
+    "regions": []
+  },
+  {
+    "name": "M8_nuts_4",
+    "stencil_value": 19,
+    "total_regions": 69,
+    "regions_over_50_pixels": 0,
+    "largest_region": 3,
+    "regions": []
+  },
+  {
+    "name": "M8_nuts_1",
+    "stencil_value": 20,
+    "total_regions": 256,
+    "regions_over_50_pixels": 0,
+    "largest_region": 24,
+    "regions": []
+  },
+  {
+    "name": "M8_nuts_2",
+    "stencil_value": 21,
+    "total_regions": 62,
+    "regions_over_50_pixels": 0,
+    "largest_region": 3,
+    "regions": []
+  },
+  {
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+    "stencil_value": 22,
+    "total_regions": 1,
+    "regions_over_50_pixels": 1,
+    "largest_region": 20258,
+    "regions": [
+      {
+        "area": 20258,
+        "bbox": [
+          2589,
+          1883,
+          173,
+          159
+        ]
+      }
+    ]
+  },
+  {
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+    "stencil_value": 23,
+    "total_regions": 1,
+    "regions_over_50_pixels": 1,
+    "largest_region": 24811,
+    "regions": [
+      {
+        "area": 24811,
+        "bbox": [
+          2080,
+          1471,
+          180,
+          182
+        ]
+      }
+    ]
+  },
+  {
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+    "stencil_value": 24,
+    "total_regions": 54,
+    "regions_over_50_pixels": 1,
+    "largest_region": 30683,
+    "regions": [
+      {
+        "area": 30683,
+        "bbox": [
+          2698,
+          931,
+          218,
+          193
+        ]
+      }
+    ]
+  },
+  {
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+    "stencil_value": 25,
+    "total_regions": 1,
+    "regions_over_50_pixels": 1,
+    "largest_region": 31493,
+    "regions": [
+      {
+        "area": 31493,
+        "bbox": [
+          1450,
+          962,
+          191,
+          213
+        ]
+      }
+    ]
+  },
+  {
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+    "stencil_value": 26,
+    "total_regions": 1,
+    "regions_over_50_pixels": 1,
+    "largest_region": 20102,
+    "regions": [
+      {
+        "area": 20102,
+        "bbox": [
+          1555,
+          1931,
+          157,
+          160
+        ]
+      }
+    ]
+  },
+  {
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+    "stencil_value": 27,
+    "total_regions": 1,
+    "regions_over_50_pixels": 1,
+    "largest_region": 3107,
+    "regions": [
+      {
+        "area": 3107,
+        "bbox": [
+          1244,
+          889,
+          36,
+          131
+        ]
+      }
+    ]
+  },
+  {
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+    "stencil_value": 28,
+    "total_regions": 10,
+    "regions_over_50_pixels": 0,
+    "largest_region": 4,
+    "regions": []
+  },
+  {
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+    "stencil_value": 29,
+    "total_regions": 0,
+    "regions_over_50_pixels": 0,
+    "largest_region": 0,
+    "regions": []
+  },
+  {
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+    "stencil_value": 30,
+    "total_regions": 0,
+    "regions_over_50_pixels": 0,
+    "largest_region": 0,
+    "regions": []
+  },
+  {
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+    "stencil_value": 31,
+    "total_regions": 0,
+    "regions_over_50_pixels": 0,
+    "largest_region": 0,
+    "regions": []
+  },
+  {
+    "name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+    "stencil_value": 32,
+    "total_regions": 1,
+    "regions_over_50_pixels": 1,
+    "largest_region": 5565,
+    "regions": [
+      {
+        "area": 5565,
+        "bbox": [
+          2494,
+          660,
+          97,
+          64
+        ]
+      }
+    ]
+  }
+]

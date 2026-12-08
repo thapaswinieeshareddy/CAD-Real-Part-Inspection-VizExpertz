@@ -1,0 +1,97 @@
+test_image,component,stencil_id,mask_pixels,changed_pixels,changed_percent,mean_difference,diagnostic
+BG_00_TestImage.png,side_cover,1,4333,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage.png,box,2,2672169,5359,0.2,0.28,REVIEW_REQUIRED
+BG_00_TestImage.png,slanted_plate,3,358,0,0.0,0.0,LOW_MASK_SUPPORT
+BG_00_TestImage.png,small_washer_2,4,700,112,16.0,8.83,REVIEW_REQUIRED
+BG_00_TestImage.png,small_washer_1,5,531,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage.png,large_washer_5,6,14443,178,1.23,0.73,REVIEW_REQUIRED
+BG_00_TestImage.png,large_washer_4,7,25535,11,0.04,0.02,REVIEW_REQUIRED
+BG_00_TestImage.png,large_washer_3,8,12775,112,0.88,0.47,REVIEW_REQUIRED
+BG_00_TestImage.png,large_washer_2,9,17200,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage.png,large_washer_1,10,23418,8031,34.29,24.21,REVIEW_REQUIRED
+BG_00_TestImage.png,M10_nuts_5,11,291,1,0.34,0.13,LOW_MASK_SUPPORT
+BG_00_TestImage.png,M10_nuts_4,12,211,0,0.0,0.0,LOW_MASK_SUPPORT
+BG_00_TestImage.png,M10_nuts_3,13,199,76,38.19,24.83,LOW_MASK_SUPPORT
+BG_00_TestImage.png,M10_nuts_2,14,72,0,0.0,0.0,LOW_MASK_SUPPORT
+BG_00_TestImage.png,M10_nuts_1,15,105,0,0.0,0.0,LOW_MASK_SUPPORT
+BG_00_TestImage.png,M8_nuts_3,16,6916,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage.png,M8_nuts_6,17,267,90,33.71,18.91,LOW_MASK_SUPPORT
+BG_00_TestImage.png,M8_nuts_5,18,114,11,9.65,3.95,LOW_MASK_SUPPORT
+BG_00_TestImage.png,M8_nuts_4,19,84,0,0.0,0.0,LOW_MASK_SUPPORT
+BG_00_TestImage.png,M8_nuts_1,20,394,86,21.83,13.49,LOW_MASK_SUPPORT
+BG_00_TestImage.png,M8_nuts_2,21,109,0,0.0,0.0,LOW_MASK_SUPPORT
+BG_00_TestImage.png,hex nut style 1 gradeab_iso-7_BRep_1.019,22,20258,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage.png,hex nut style 1 gradeab_iso-7_BRep_1.020,23,24811,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage.png,hex nut style 1 gradeab_iso-7_BRep_1.021,24,30763,17476,56.81,36.97,REVIEW_REQUIRED
+BG_00_TestImage.png,hex nut style 1 gradeab_iso-7_BRep_1.017,25,31493,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage.png,hex nut style 1 gradeab_iso-7_BRep_1.018,26,20102,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage.png,hex nut style 1 gradeab_iso-7_BRep_1.003,27,3107,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage.png,hex nut style 1 gradeab_iso-7_BRep_1.004,28,18,0,0.0,0.0,LOW_MASK_SUPPORT
+BG_00_TestImage.png,hex nut style 1 gradeab_iso-7_BRep_1.001,29,0,0,0,0,NO_MASK_PIXELS
+BG_00_TestImage.png,hex nut style 1 gradeab_iso-7_BRep_1.002,30,0,0,0,0,NO_MASK_PIXELS
+BG_00_TestImage.png,hex nut style 1 gradeab_iso-7_BRep_1.027,31,0,0,0,0,NO_MASK_PIXELS
+BG_00_TestImage.png,hex nut style 1 gradeab_iso-7_BRep_1.028,32,5565,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage2.png,side_cover,1,4333,3,0.07,0.05,REVIEW_REQUIRED
+BG_00_TestImage2.png,box,2,2672169,10085,0.38,0.56,REVIEW_REQUIRED
+BG_00_TestImage2.png,slanted_plate,3,358,0,0.0,0.0,LOW_MASK_SUPPORT
+BG_00_TestImage2.png,small_washer_2,4,700,70,10.0,7.55,REVIEW_REQUIRED
+BG_00_TestImage2.png,small_washer_1,5,531,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage2.png,large_washer_5,6,14443,100,0.69,0.62,REVIEW_REQUIRED
+BG_00_TestImage2.png,large_washer_4,7,25535,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage2.png,large_washer_3,8,12775,75,0.59,0.4,REVIEW_REQUIRED
+BG_00_TestImage2.png,large_washer_2,9,17200,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage2.png,large_washer_1,10,23418,6482,27.68,25.64,REVIEW_REQUIRED
+BG_00_TestImage2.png,M10_nuts_5,11,291,0,0.0,0.03,LOW_MASK_SUPPORT
+BG_00_TestImage2.png,M10_nuts_4,12,211,0,0.0,0.0,LOW_MASK_SUPPORT
+BG_00_TestImage2.png,M10_nuts_3,13,199,48,24.12,22.68,LOW_MASK_SUPPORT
+BG_00_TestImage2.png,M10_nuts_2,14,72,0,0.0,0.0,LOW_MASK_SUPPORT
+BG_00_TestImage2.png,M10_nuts_1,15,105,0,0.0,0.0,LOW_MASK_SUPPORT
+BG_00_TestImage2.png,M8_nuts_3,16,6916,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage2.png,M8_nuts_6,17,267,39,14.61,14.58,LOW_MASK_SUPPORT
+BG_00_TestImage2.png,M8_nuts_5,18,114,1,0.88,1.51,LOW_MASK_SUPPORT
+BG_00_TestImage2.png,M8_nuts_4,19,84,0,0.0,0.0,LOW_MASK_SUPPORT
+BG_00_TestImage2.png,M8_nuts_1,20,394,41,10.41,11.61,LOW_MASK_SUPPORT
+BG_00_TestImage2.png,M8_nuts_2,21,109,0,0.0,0.0,LOW_MASK_SUPPORT
+BG_00_TestImage2.png,hex nut style 1 gradeab_iso-7_BRep_1.019,22,20258,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage2.png,hex nut style 1 gradeab_iso-7_BRep_1.020,23,24811,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage2.png,hex nut style 1 gradeab_iso-7_BRep_1.021,24,30763,12753,41.46,32.19,REVIEW_REQUIRED
+BG_00_TestImage2.png,hex nut style 1 gradeab_iso-7_BRep_1.017,25,31493,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage2.png,hex nut style 1 gradeab_iso-7_BRep_1.018,26,20102,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage2.png,hex nut style 1 gradeab_iso-7_BRep_1.003,27,3107,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage2.png,hex nut style 1 gradeab_iso-7_BRep_1.004,28,18,0,0.0,0.0,LOW_MASK_SUPPORT
+BG_00_TestImage2.png,hex nut style 1 gradeab_iso-7_BRep_1.001,29,0,0,0,0,NO_MASK_PIXELS
+BG_00_TestImage2.png,hex nut style 1 gradeab_iso-7_BRep_1.002,30,0,0,0,0,NO_MASK_PIXELS
+BG_00_TestImage2.png,hex nut style 1 gradeab_iso-7_BRep_1.027,31,0,0,0,0,NO_MASK_PIXELS
+BG_00_TestImage2.png,hex nut style 1 gradeab_iso-7_BRep_1.028,32,5565,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage3.png,side_cover,1,4333,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage3.png,box,2,2672169,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage3.png,slanted_plate,3,358,0,0.0,0.11,LOW_MASK_SUPPORT
+BG_00_TestImage3.png,small_washer_2,4,700,0,0.0,0.05,REVIEW_REQUIRED
+BG_00_TestImage3.png,small_washer_1,5,531,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage3.png,large_washer_5,6,14443,0,0.0,0.01,REVIEW_REQUIRED
+BG_00_TestImage3.png,large_washer_4,7,25535,151,0.59,3.47,REVIEW_REQUIRED
+BG_00_TestImage3.png,large_washer_3,8,12775,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage3.png,large_washer_2,9,17200,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage3.png,large_washer_1,10,23418,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage3.png,M10_nuts_5,11,291,1,0.34,3.67,LOW_MASK_SUPPORT
+BG_00_TestImage3.png,M10_nuts_4,12,211,0,0.0,0.0,LOW_MASK_SUPPORT
+BG_00_TestImage3.png,M10_nuts_3,13,199,0,0.0,0.0,LOW_MASK_SUPPORT
+BG_00_TestImage3.png,M10_nuts_2,14,72,0,0.0,0.0,LOW_MASK_SUPPORT
+BG_00_TestImage3.png,M10_nuts_1,15,105,0,0.0,0.0,LOW_MASK_SUPPORT
+BG_00_TestImage3.png,M8_nuts_3,16,6916,2,0.03,0.28,REVIEW_REQUIRED
+BG_00_TestImage3.png,M8_nuts_6,17,267,0,0.0,0.0,LOW_MASK_SUPPORT
+BG_00_TestImage3.png,M8_nuts_5,18,114,0,0.0,0.0,LOW_MASK_SUPPORT
+BG_00_TestImage3.png,M8_nuts_4,19,84,0,0.0,0.0,LOW_MASK_SUPPORT
+BG_00_TestImage3.png,M8_nuts_1,20,394,1,0.25,3.16,LOW_MASK_SUPPORT
+BG_00_TestImage3.png,M8_nuts_2,21,109,0,0.0,0.0,LOW_MASK_SUPPORT
+BG_00_TestImage3.png,hex nut style 1 gradeab_iso-7_BRep_1.019,22,20258,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage3.png,hex nut style 1 gradeab_iso-7_BRep_1.020,23,24811,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage3.png,hex nut style 1 gradeab_iso-7_BRep_1.021,24,30763,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage3.png,hex nut style 1 gradeab_iso-7_BRep_1.017,25,31493,5963,18.93,23.95,REVIEW_REQUIRED
+BG_00_TestImage3.png,hex nut style 1 gradeab_iso-7_BRep_1.018,26,20102,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage3.png,hex nut style 1 gradeab_iso-7_BRep_1.003,27,3107,0,0.0,0.0,REVIEW_REQUIRED
+BG_00_TestImage3.png,hex nut style 1 gradeab_iso-7_BRep_1.004,28,18,0,0.0,0.0,LOW_MASK_SUPPORT
+BG_00_TestImage3.png,hex nut style 1 gradeab_iso-7_BRep_1.001,29,0,0,0,0,NO_MASK_PIXELS
+BG_00_TestImage3.png,hex nut style 1 gradeab_iso-7_BRep_1.002,30,0,0,0,0,NO_MASK_PIXELS
+BG_00_TestImage3.png,hex nut style 1 gradeab_iso-7_BRep_1.027,31,0,0,0,0,NO_MASK_PIXELS
+BG_00_TestImage3.png,hex nut style 1 gradeab_iso-7_BRep_1.028,32,5565,0,0.0,0.0,REVIEW_REQUIRED

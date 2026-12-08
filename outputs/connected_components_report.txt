@@ -1,0 +1,213 @@
+
+========== CONNECTED COMPONENT REPORT ==========
+
+side_cover | ID=1
+Connected regions: 925
+  Area=181, BoundingBox=(2060,454,1,181)
+  Area=58, BoundingBox=(1994,686,1,58)
+  Area=58, BoundingBox=(1992,455,1,58)
+  Area=57, BoundingBox=(1993,571,1,57)
+  Area=39, BoundingBox=(2809,2024,39,33)
+
+box | ID=2
+Connected regions: 1
+  Area=2672169, BoundingBox=(1254,193,1821,1928)
+
+slanted_plate | ID=3
+Connected regions: 262
+  Area=12, BoundingBox=(1549,1176,12,1)
+  Area=5, BoundingBox=(2552,1942,1,5)
+  Area=5, BoundingBox=(1517,1992,1,5)
+  Area=4, BoundingBox=(2553,1960,1,4)
+  Area=4, BoundingBox=(1623,1897,4,1)
+
+small_washer_2 | ID=4
+Connected regions: 404
+  Area=23, BoundingBox=(1719,2027,21,23)
+  Area=19, BoundingBox=(1718,1923,19,19)
+  Area=9, BoundingBox=(2935,975,1,9)
+  Area=8, BoundingBox=(1413,993,4,8)
+  Area=7, BoundingBox=(1751,1984,1,7)
+
+small_washer_1 | ID=5
+Connected regions: 291
+  Area=28, BoundingBox=(2039,1529,1,28)
+  Area=20, BoundingBox=(2570,1882,20,20)
+  Area=10, BoundingBox=(2648,672,1,10)
+  Area=9, BoundingBox=(2614,633,9,1)
+  Area=9, BoundingBox=(2588,745,9,1)
+
+large_washer_5 | ID=6
+Connected regions: 334
+  Area=13905, BoundingBox=(1517,1897,234,159)
+  Area=30, BoundingBox=(2670,1850,30,1)
+  Area=11, BoundingBox=(2684,1095,11,11)
+  Area=9, BoundingBox=(2755,1133,9,1)
+  Area=8, BoundingBox=(2887,1082,8,8)
+
+large_washer_4 | ID=7
+Connected regions: 166
+  Area=25289, BoundingBox=(1405,919,284,257)
+  Area=11, BoundingBox=(1266,1020,11,1)
+  Area=8, BoundingBox=(1253,888,8,1)
+  Area=5, BoundingBox=(2859,1109,5,5)
+  Area=4, BoundingBox=(1244,961,1,4)
+
+large_washer_3 | ID=8
+Connected regions: 153
+  Area=12537, BoundingBox=(2553,1851,229,174)
+  Area=11, BoundingBox=(2764,1133,11,1)
+  Area=9, BoundingBox=(2934,994,1,9)
+  Area=4, BoundingBox=(2883,1090,4,4)
+  Area=4, BoundingBox=(2695,1106,4,4)
+
+large_washer_2 | ID=9
+Connected regions: 71
+  Area=17071, BoundingBox=(2040,1433,251,209)
+  Area=11, BoundingBox=(2648,682,1,11)
+  Area=9, BoundingBox=(2623,633,9,1)
+  Area=8, BoundingBox=(2615,744,8,1)
+  Area=5, BoundingBox=(2583,744,5,2)
+
+large_washer_1 | ID=10
+Connected regions: 1
+  Area=23418, BoundingBox=(2658,879,277,255)
+
+M10_nuts_5 | ID=11
+Connected regions: 199
+  Area=17, BoundingBox=(1712,1968,1,17)
+  Area=7, BoundingBox=(1450,1090,1,7)
+  Area=6, BoundingBox=(1451,1064,1,6)
+  Area=5, BoundingBox=(1452,1043,1,5)
+  Area=4, BoundingBox=(2725,1902,4,4)
+
+M10_nuts_4 | ID=12
+Connected regions: 157
+  Area=10, BoundingBox=(2595,634,10,1)
+  Area=9, BoundingBox=(2606,744,9,1)
+  Area=7, BoundingBox=(2632,633,7,2)
+  Area=4, BoundingBox=(2647,701,1,4)
+  Area=3, BoundingBox=(2647,667,1,3)
+
+M10_nuts_3 | ID=13
+Connected regions: 130
+  Area=27, BoundingBox=(1243,918,1,27)
+  Area=7, BoundingBox=(1259,1020,7,1)
+  Area=6, BoundingBox=(2840,931,6,1)
+  Area=5, BoundingBox=(2761,935,5,1)
+  Area=4, BoundingBox=(2855,1114,4,4)
+
+M10_nuts_2 | ID=14
+Connected regions: 52
+  Area=4, BoundingBox=(1581,2073,4,3)
+  Area=4, BoundingBox=(1572,2068,4,3)
+  Area=3, BoundingBox=(1554,2053,1,3)
+  Area=2, BoundingBox=(1705,2061,1,2)
+  Area=2, BoundingBox=(1623,2090,2,1)
+
+M10_nuts_1 | ID=15
+Connected regions: 66
+  Area=4, BoundingBox=(2717,1897,4,2)
+  Area=4, BoundingBox=(2706,1892,4,2)
+  Area=3, BoundingBox=(2722,1899,3,3)
+  Area=3, BoundingBox=(2601,2009,3,3)
+  Area=2, BoundingBox=(2761,1954,1,2)
+
+M8_nuts_3 | ID=16
+Connected regions: 225
+  Area=6480, BoundingBox=(2576,634,72,111)
+  Area=14, BoundingBox=(1577,976,14,8)
+  Area=10, BoundingBox=(1450,1097,1,10)
+  Area=9, BoundingBox=(2220,1491,9,9)
+  Area=6, BoundingBox=(2213,1488,6,3)
+
+M8_nuts_6 | ID=17
+Connected regions: 156
+  Area=7, BoundingBox=(2800,1124,7,1)
+  Area=6, BoundingBox=(2868,1098,6,6)
+  Area=6, BoundingBox=(2824,932,6,1)
+  Area=6, BoundingBox=(2498,719,6,5)
+  Area=5, BoundingBox=(2771,1124,5,1)
+
+M8_nuts_5 | ID=18
+Connected regions: 93
+  Area=5, BoundingBox=(2863,1104,5,5)
+  Area=3, BoundingBox=(2667,1889,3,1)
+  Area=2, BoundingBox=(2850,1118,2,1)
+  Area=2, BoundingBox=(2844,1119,2,1)
+  Area=2, BoundingBox=(2838,1120,2,1)
+
+M8_nuts_4 | ID=19
+Connected regions: 69
+  Area=3, BoundingBox=(2146,1480,3,1)
+  Area=3, BoundingBox=(2082,1599,1,3)
+  Area=3, BoundingBox=(2080,1584,1,3)
+  Area=2, BoundingBox=(2259,1542,1,2)
+  Area=2, BoundingBox=(2256,1528,1,2)
+
+M8_nuts_1 | ID=20
+Connected regions: 256
+  Area=24, BoundingBox=(2776,1124,24,1)
+  Area=10, BoundingBox=(1450,1107,1,10)
+  Area=9, BoundingBox=(2591,689,1,9)
+  Area=7, BoundingBox=(1604,991,7,7)
+  Area=6, BoundingBox=(2830,932,6,1)
+
+M8_nuts_2 | ID=21
+Connected regions: 62
+  Area=3, BoundingBox=(1711,2000,1,3)
+  Area=3, BoundingBox=(1617,1937,3,1)
+  Area=3, BoundingBox=(1560,1971,1,3)
+  Area=3, BoundingBox=(1559,1986,1,3)
+  Area=3, BoundingBox=(1558,2000,1,3)
+
+hex nut style 1 gradeab_iso-7_BRep_1.019 | ID=22
+Connected regions: 1
+  Area=20258, BoundingBox=(2589,1883,173,159)
+
+hex nut style 1 gradeab_iso-7_BRep_1.020 | ID=23
+Connected regions: 1
+  Area=24811, BoundingBox=(2080,1471,180,182)
+
+hex nut style 1 gradeab_iso-7_BRep_1.021 | ID=24
+Connected regions: 54
+  Area=30683, BoundingBox=(2698,931,218,193)
+  Area=7, BoundingBox=(2494,696,1,7)
+  Area=4, BoundingBox=(2591,685,1,4)
+  Area=4, BoundingBox=(2494,685,1,4)
+  Area=3, BoundingBox=(2590,704,1,3)
+
+hex nut style 1 gradeab_iso-7_BRep_1.017 | ID=25
+Connected regions: 1
+  Area=31493, BoundingBox=(1450,962,191,213)
+
+hex nut style 1 gradeab_iso-7_BRep_1.018 | ID=26
+Connected regions: 1
+  Area=20102, BoundingBox=(1555,1931,157,160)
+
+hex nut style 1 gradeab_iso-7_BRep_1.003 | ID=27
+Connected regions: 1
+  Area=3107, BoundingBox=(1244,889,36,131)
+
+hex nut style 1 gradeab_iso-7_BRep_1.004 | ID=28
+Connected regions: 10
+  Area=4, BoundingBox=(2580,659,4,2)
+  Area=3, BoundingBox=(2590,674,1,3)
+  Area=2, BoundingBox=(2590,702,1,2)
+  Area=2, BoundingBox=(2580,721,2,1)
+  Area=2, BoundingBox=(2575,718,2,2)
+
+hex nut style 1 gradeab_iso-7_BRep_1.001 | ID=29
+Connected regions: 0
+
+hex nut style 1 gradeab_iso-7_BRep_1.002 | ID=30
+Connected regions: 0
+
+hex nut style 1 gradeab_iso-7_BRep_1.027 | ID=31
+Connected regions: 0
+
+hex nut style 1 gradeab_iso-7_BRep_1.028 | ID=32
+Connected regions: 1
+  Area=5565, BoundingBox=(2494,660,97,64)
+
+Visualization saved: C:\Users\thapa\Downloads\CAD-Real-Part-Inspection-VizExpertz-main\CAD-Real-Part-Inspection-VizExpertz-main\outputs\all_components_mask.png

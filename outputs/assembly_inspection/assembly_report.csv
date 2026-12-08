@@ -1,0 +1,4 @@
+test_image,assembly_ids,changed_percent,matches,inliers,inlier_ratio,status
+BG_00_TestImage.png,"10,24",31.63,9943,9939,0.9996,REVIEW
+BG_00_TestImage2.png,"10,24",29.15,9968,9935,0.9967,REVIEW
+BG_00_TestImage3.png,"10,24",0.0,9927,9923,0.9996,REVIEW
